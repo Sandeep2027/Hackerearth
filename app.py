@@ -8,6 +8,8 @@ from sklearn.metrics.pairwise import cosine_similarity
 import numpy as np
 import os
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 app.secret_key = 'supersecretkey'  
 
